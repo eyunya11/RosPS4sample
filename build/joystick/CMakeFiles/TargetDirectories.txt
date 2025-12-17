@@ -1,0 +1,10 @@
+/rosProjects/joystick/build/joystick/CMakeFiles/uninstall.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/joystick_uninstall.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/ps4_reader.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/test.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/edit_cache.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/rebuild_cache.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/list_install_components.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/install.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/install/local.dir
+/rosProjects/joystick/build/joystick/CMakeFiles/install/strip.dir

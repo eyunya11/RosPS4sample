@@ -1,0 +1,16 @@
+/rosProjects/joystick/install/joystick/lib/joystick/ps4_reader
+/rosProjects/joystick/install/joystick/share/ament_index/resource_index/package_run_dependencies/joystick
+/rosProjects/joystick/install/joystick/share/ament_index/resource_index/parent_prefix_path/joystick
+/rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.sh
+/rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.dsv
+/rosProjects/joystick/install/joystick/share/joystick/environment/path.sh
+/rosProjects/joystick/install/joystick/share/joystick/environment/path.dsv
+/rosProjects/joystick/install/joystick/share/joystick/local_setup.bash
+/rosProjects/joystick/install/joystick/share/joystick/local_setup.sh
+/rosProjects/joystick/install/joystick/share/joystick/local_setup.zsh
+/rosProjects/joystick/install/joystick/share/joystick/local_setup.dsv
+/rosProjects/joystick/install/joystick/share/joystick/package.dsv
+/rosProjects/joystick/install/joystick/share/ament_index/resource_index/packages/joystick
+/rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig.cmake
+/rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig-version.cmake
+/rosProjects/joystick/install/joystick/share/joystick/package.xml

@@ -1,0 +1,2 @@
+Invoking command in '/rosProjects/joystick/build/joystick': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/joystick/build/joystick -- -j16 -l16
+Invoked command in '/rosProjects/joystick/build/joystick' returned '2': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/joystick/build/joystick -- -j16 -l16

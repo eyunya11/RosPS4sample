@@ -1,0 +1,26 @@
+[0.019s] Invoking command in '/rosProjects/joystick/build/joystick': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/joystick/build/joystick -- -j16 -l16
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target ps4_reader[0m
+[0.109s] [ 50%] [32mBuilding CXX object CMakeFiles/ps4_reader.dir/src/ps4_reader.cpp.o[0m
+[5.907s] [100%] [32m[1mLinking CXX executable ps4_reader[0m
+[6.142s] [100%] Built target ps4_reader
+[6.151s] Invoked command in '/rosProjects/joystick/build/joystick' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/joystick/build/joystick -- -j16 -l16
+[6.159s] Invoking command in '/rosProjects/joystick/build/joystick': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /rosProjects/joystick/build/joystick
+[6.164s] -- Install configuration: ""
+[6.164s] -- Execute custom install script
+[6.164s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/lib/joystick/ps4_reader
+[6.164s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/package_run_dependencies/joystick
+[6.164s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/parent_prefix_path/joystick
+[6.164s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.sh
+[6.164s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.dsv
+[6.164s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/path.sh
+[6.165s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/path.dsv
+[6.165s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.bash
+[6.165s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.sh
+[6.165s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.zsh
+[6.165s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.dsv
+[6.165s] -- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/package.dsv
+[6.171s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/packages/joystick
+[6.172s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig.cmake
+[6.172s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig-version.cmake
+[6.172s] -- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/package.xml
+[6.174s] Invoked command in '/rosProjects/joystick/build/joystick' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /rosProjects/joystick/build/joystick

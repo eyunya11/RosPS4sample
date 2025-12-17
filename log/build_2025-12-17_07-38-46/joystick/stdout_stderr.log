@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target ps4_reader[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ps4_reader.dir/src/ps4_reader.cpp.o[0m
+[100%] [32m[1mLinking CXX executable ps4_reader[0m
+[100%] Built target ps4_reader
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/lib/joystick/ps4_reader
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/package_run_dependencies/joystick
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/parent_prefix_path/joystick
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/path.sh
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/environment/path.dsv
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.bash
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.sh
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.zsh
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/local_setup.dsv
+-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/package.dsv
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/packages/joystick
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig.cmake
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig-version.cmake
+-- Up-to-date symlink: /rosProjects/joystick/install/joystick/share/joystick/package.xml

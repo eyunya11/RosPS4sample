@@ -1,0 +1,83 @@
+[0.000000] (-) TimerEvent: {}
+[0.000208] (joystick) JobQueued: {'identifier': 'joystick', 'dependencies': OrderedDict()}
+[0.000283] (joystick) JobStarted: {'identifier': 'joystick'}
+[0.016585] (joystick) JobProgress: {'identifier': 'joystick', 'progress': 'cmake'}
+[0.018306] (joystick) JobProgress: {'identifier': 'joystick', 'progress': 'build'}
+[0.018527] (joystick) Command: {'cmd': ['/usr/bin/cmake', '--build', '/rosProjects/joystick/build/joystick', '--', '-j16', '-l16'], 'cwd': '/rosProjects/joystick/build/joystick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,60,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/joystick/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_HIGHLIGHT', '#DD4814'), ('BYOBU_ACCENT', '#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/rosProjects/joystick/install/joystick:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--vXmJaJak'), ('PWD', '/rosProjects/joystick/build/joystick'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%2'), ('CMAKE_PREFIX_PATH', '/rosProjects/joystick/install/joystick:/opt/ros/humble'), ('BYOBU_TTY', '/dev/pts/0')]), 'shell': False}
+[0.082361] (joystick) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ps4_reader\x1b[0m\n'}
+[0.098693] (-) TimerEvent: {}
+[0.116313] (joystick) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ps4_reader.dir/src/ps4_reader.cpp.o\x1b[0m\n'}
+[0.198889] (-) TimerEvent: {}
+[0.299487] (-) TimerEvent: {}
+[0.399997] (-) TimerEvent: {}
+[0.500518] (-) TimerEvent: {}
+[0.601011] (-) TimerEvent: {}
+[0.701524] (-) TimerEvent: {}
+[0.802213] (-) TimerEvent: {}
+[0.902741] (-) TimerEvent: {}
+[1.003228] (-) TimerEvent: {}
+[1.103719] (-) TimerEvent: {}
+[1.204224] (-) TimerEvent: {}
+[1.304721] (-) TimerEvent: {}
+[1.405231] (-) TimerEvent: {}
+[1.505719] (-) TimerEvent: {}
+[1.606211] (-) TimerEvent: {}
+[1.706639] (-) TimerEvent: {}
+[1.807023] (-) TimerEvent: {}
+[1.907463] (-) TimerEvent: {}
+[2.007890] (-) TimerEvent: {}
+[2.108403] (-) TimerEvent: {}
+[2.208829] (-) TimerEvent: {}
+[2.309269] (-) TimerEvent: {}
+[2.409602] (-) TimerEvent: {}
+[2.509935] (-) TimerEvent: {}
+[2.529929] (joystick) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[2.530236] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[2.530281] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[2.530313] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[2.530341] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[2.530368] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[2.530393] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[2.530418] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[2.530443] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[2.530467] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[2.530491] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[2.530515] (joystick) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:5\x1b[m\x1b[K:\n'}
+[2.530540] (joystick) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid PS4Reader::joy_callback(const Joy&) const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.530566] (joystick) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:33:70:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[Kcross_button\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.530591] (joystick) StderrLine: {'line': b'   33 |                         left_stick_x, left_stick_y, left_stick_dgree \x1b[01;31m\x1b[Kcross_button\x1b[m\x1b[K);\n'}
+[2.530615] (joystick) StderrLine: {'line': b'      |                                                                      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.530639] (joystick) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:32:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.530663] (joystick) StderrLine: {'line': b'   32 |             \x1b[01;36m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->get_logger(), "\xe5\xb7\xa6\xe3\x82\xb9\xe3\x83\x86\xe3\x82\xa3\xe3\x83\x83\xe3\x82\xaf: (%.2f, %.2f) \xe8\xa7\x92\xe5\xba\xa6: %.2f | X Button: %d",\n'}
+[2.530688] (joystick) StderrLine: {'line': b'      |             \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.535166] (joystick) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:32:45:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects a matching \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 argument [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.535462] (joystick) StderrLine: {'line': b'   32 |             RCLCPP_INFO(this->get_logger(), \x1b[01;35m\x1b[K"\xe5\xb7\xa6\xe3\x82\xb9\xe3\x83\x86\xe3\x82\xa3\xe3\x83\x83\xe3\x82\xaf: (%.2f, %.2f) \xe8\xa7\x92\xe5\xba\xa6: %.2f | X Button: %d"\x1b[m\x1b[K,\n'}
+[2.535583] (joystick) StderrLine: {'line': b'      |                                             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.535687] (joystick) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:32:97:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[2.535785] (joystick) StderrLine: {'line': b'   32 |             RCLCPP_INFO(this->get_logger(), "\xe5\xb7\xa6\xe3\x82\xb9\xe3\x83\x86\xe3\x82\xa3\xe3\x83\x83\xe3\x82\xaf: (%.2f, %.2f) \xe8\xa7\x92\xe5\xba\xa6: %.2f | X Button: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K",\n'}
+[2.535892] (joystick) StderrLine: {'line': b'      |                                                                                                \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[2.535989] (joystick) StderrLine: {'line': b'      |                                                                                                 \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[2.536091] (joystick) StderrLine: {'line': b'      |                                                                                                 \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[2.536190] (joystick) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/joystick/src/ps4_reader.cpp:29:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kcross_button\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.536299] (joystick) StderrLine: {'line': b'   29 |             int \x1b[01;35m\x1b[Kcross_button\x1b[m\x1b[K = msg.buttons[0];\n'}
+[2.536408] (joystick) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.610063] (-) TimerEvent: {}
+[2.710419] (-) TimerEvent: {}
+[2.810733] (-) TimerEvent: {}
+[2.911019] (-) TimerEvent: {}
+[3.011394] (-) TimerEvent: {}
+[3.111722] (-) TimerEvent: {}
+[3.212049] (-) TimerEvent: {}
+[3.312395] (-) TimerEvent: {}
+[3.412683] (-) TimerEvent: {}
+[3.513013] (-) TimerEvent: {}
+[3.613362] (-) TimerEvent: {}
+[3.713708] (-) TimerEvent: {}
+[3.814054] (-) TimerEvent: {}
+[3.914391] (-) TimerEvent: {}
+[3.987986] (joystick) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ps4_reader.dir/build.make:76: CMakeFiles/ps4_reader.dir/src/ps4_reader.cpp.o] Error 1\n'}
+[3.988355] (joystick) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ps4_reader.dir/all] Error 2\n'}
+[3.988746] (joystick) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[3.991925] (joystick) CommandEnded: {'returncode': 2}
+[3.999163] (joystick) JobEnded: {'identifier': 'joystick', 'rc': 2}
+[4.009605] (-) EventReactorShutdown: {}

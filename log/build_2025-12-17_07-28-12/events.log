@@ -1,0 +1,150 @@
+[0.000000] (-) TimerEvent: {}
+[0.000238] (joystick) JobQueued: {'identifier': 'joystick', 'dependencies': OrderedDict()}
+[0.000293] (joystick) JobStarted: {'identifier': 'joystick'}
+[0.015554] (joystick) JobProgress: {'identifier': 'joystick', 'progress': 'cmake'}
+[0.016646] (joystick) Command: {'cmd': ['/usr/bin/cmake', '/rosProjects/joystick', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/rosProjects/joystick/install/joystick'], 'cwd': '/rosProjects/joystick/build/joystick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,60,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/joystick/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_HIGHLIGHT', '#DD4814'), ('BYOBU_ACCENT', '#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--vXmJaJak'), ('PWD', '/rosProjects/joystick/build/joystick'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%2'), ('BYOBU_TTY', '/dev/pts/0'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098890] (-) TimerEvent: {}
+[0.099316] (joystick) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.183589] (joystick) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.193849] (joystick) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199017] (-) TimerEvent: {}
+[0.299420] (-) TimerEvent: {}
+[0.303589] (joystick) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.314353] (joystick) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.314720] (joystick) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.315328] (joystick) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.320283] (joystick) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399547] (-) TimerEvent: {}
+[0.440722] (joystick) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.449537] (joystick) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.449937] (joystick) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.450551] (joystick) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.455256] (joystick) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.499675] (-) TimerEvent: {}
+[0.600037] (-) TimerEvent: {}
+[0.660392] (joystick) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.700147] (-) TimerEvent: {}
+[0.740624] (joystick) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.787750] (joystick) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.800261] (-) TimerEvent: {}
+[0.852006] (joystick) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.859667] (joystick) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.871760] (joystick) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.890680] (joystick) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.900463] (-) TimerEvent: {}
+[0.914799] (joystick) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.982081] (joystick) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.986839] (joystick) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.000525] (-) TimerEvent: {}
+[1.100757] (-) TimerEvent: {}
+[1.151416] (joystick) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.197690] (joystick) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.200884] (-) TimerEvent: {}
+[1.277120] (joystick) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.291956] (joystick) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.301017] (-) TimerEvent: {}
+[1.401348] (-) TimerEvent: {}
+[1.419564] (joystick) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.420222] (joystick) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.501497] (-) TimerEvent: {}
+[1.569431] (joystick) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.570835] (joystick) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.601655] (-) TimerEvent: {}
+[1.646884] (joystick) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.688710] (joystick) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.701785] (-) TimerEvent: {}
+[1.802110] (-) TimerEvent: {}
+[1.805487] (joystick) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.805802] (joystick) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.805930] (joystick) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.807935] (joystick) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.813606] (joystick) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.816262] (joystick) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.828870] (joystick) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.829081] (joystick) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.830895] (joystick) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.832991] (joystick) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.848523] (joystick) StdoutLine: {'line': b'-- Generating done\n'}
+[1.853425] (joystick) StdoutLine: {'line': b'-- Build files have been written to: /rosProjects/joystick/build/joystick\n'}
+[1.863038] (joystick) CommandEnded: {'returncode': 0}
+[1.863915] (joystick) JobProgress: {'identifier': 'joystick', 'progress': 'build'}
+[1.865582] (joystick) Command: {'cmd': ['/usr/bin/cmake', '--build', '/rosProjects/joystick/build/joystick', '--', '-j16', '-l16'], 'cwd': '/rosProjects/joystick/build/joystick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,60,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/joystick/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_HIGHLIGHT', '#DD4814'), ('BYOBU_ACCENT', '#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--vXmJaJak'), ('PWD', '/rosProjects/joystick/build/joystick'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%2'), ('BYOBU_TTY', '/dev/pts/0'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.902233] (-) TimerEvent: {}
+[1.928802] (joystick) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ps4_reader.dir/src/ps4_reader.cpp.o\x1b[0m\n'}
+[2.002325] (-) TimerEvent: {}
+[2.102594] (-) TimerEvent: {}
+[2.202901] (-) TimerEvent: {}
+[2.303163] (-) TimerEvent: {}
+[2.403484] (-) TimerEvent: {}
+[2.503787] (-) TimerEvent: {}
+[2.604125] (-) TimerEvent: {}
+[2.704389] (-) TimerEvent: {}
+[2.804681] (-) TimerEvent: {}
+[2.905011] (-) TimerEvent: {}
+[3.005348] (-) TimerEvent: {}
+[3.105671] (-) TimerEvent: {}
+[3.205976] (-) TimerEvent: {}
+[3.306257] (-) TimerEvent: {}
+[3.406603] (-) TimerEvent: {}
+[3.506905] (-) TimerEvent: {}
+[3.607206] (-) TimerEvent: {}
+[3.707493] (-) TimerEvent: {}
+[3.807766] (-) TimerEvent: {}
+[3.908006] (-) TimerEvent: {}
+[4.008328] (-) TimerEvent: {}
+[4.108659] (-) TimerEvent: {}
+[4.208981] (-) TimerEvent: {}
+[4.309288] (-) TimerEvent: {}
+[4.409626] (-) TimerEvent: {}
+[4.509939] (-) TimerEvent: {}
+[4.610256] (-) TimerEvent: {}
+[4.720963] (-) TimerEvent: {}
+[4.821289] (-) TimerEvent: {}
+[4.921642] (-) TimerEvent: {}
+[5.022011] (-) TimerEvent: {}
+[5.122357] (-) TimerEvent: {}
+[5.222679] (-) TimerEvent: {}
+[5.322997] (-) TimerEvent: {}
+[5.423327] (-) TimerEvent: {}
+[5.523634] (-) TimerEvent: {}
+[5.623958] (-) TimerEvent: {}
+[5.724279] (-) TimerEvent: {}
+[5.824619] (-) TimerEvent: {}
+[5.924941] (-) TimerEvent: {}
+[6.025256] (-) TimerEvent: {}
+[6.125580] (-) TimerEvent: {}
+[6.225903] (-) TimerEvent: {}
+[6.326223] (-) TimerEvent: {}
+[6.426560] (-) TimerEvent: {}
+[6.526889] (-) TimerEvent: {}
+[6.627223] (-) TimerEvent: {}
+[6.704017] (joystick) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ps4_reader\x1b[0m\n'}
+[6.727368] (-) TimerEvent: {}
+[6.827692] (-) TimerEvent: {}
+[6.927982] (-) TimerEvent: {}
+[6.930756] (joystick) StdoutLine: {'line': b'[100%] Built target ps4_reader\n'}
+[6.942806] (joystick) CommandEnded: {'returncode': 0}
+[6.943226] (joystick) JobProgress: {'identifier': 'joystick', 'progress': 'install'}
+[6.951420] (joystick) Command: {'cmd': ['/usr/bin/cmake', '--install', '/rosProjects/joystick/build/joystick'], 'cwd': '/rosProjects/joystick/build/joystick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,60,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/joystick/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_HIGHLIGHT', '#DD4814'), ('BYOBU_ACCENT', '#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--vXmJaJak'), ('PWD', '/rosProjects/joystick/build/joystick'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%2'), ('BYOBU_TTY', '/dev/pts/0'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.956681] (joystick) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.956996] (joystick) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.957254] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/lib/joystick/ps4_reader\n'}
+[6.964193] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/package_run_dependencies/joystick\n'}
+[6.970494] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/parent_prefix_path/joystick\n'}
+[6.977961] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.sh\n'}
+[6.984994] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/environment/ament_prefix_path.dsv\n'}
+[6.992010] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/environment/path.sh\n'}
+[6.998551] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/environment/path.dsv\n'}
+[7.005113] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/local_setup.bash\n'}
+[7.012028] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/local_setup.sh\n'}
+[7.019583] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/local_setup.zsh\n'}
+[7.026792] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/local_setup.dsv\n'}
+[7.028049] (-) TimerEvent: {}
+[7.037808] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/package.dsv\n'}
+[7.045208] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/ament_index/resource_index/packages/joystick\n'}
+[7.051825] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig.cmake\n'}
+[7.058126] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/cmake/joystickConfig-version.cmake\n'}
+[7.065126] (joystick) StdoutLine: {'line': b'-- Symlinking: /rosProjects/joystick/install/joystick/share/joystick/package.xml\n'}
+[7.074260] (joystick) CommandEnded: {'returncode': 0}
+[7.084747] (joystick) JobEnded: {'identifier': 'joystick', 'rc': 0}
+[7.085411] (-) EventReactorShutdown: {}

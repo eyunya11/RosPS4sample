@@ -1,0 +1,6 @@
+Invoking command in '/rosProjects/joystick/build/joystick': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /rosProjects/joystick -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/rosProjects/joystick/install/joystick
+Invoked command in '/rosProjects/joystick/build/joystick' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /rosProjects/joystick -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/rosProjects/joystick/install/joystick
+Invoking command in '/rosProjects/joystick/build/joystick': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /rosProjects/joystick/build/joystick -- -j16 -l16
+Invoked command in '/rosProjects/joystick/build/joystick' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /rosProjects/joystick/build/joystick -- -j16 -l16
+Invoking command in '/rosProjects/joystick/build/joystick': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /rosProjects/joystick/build/joystick
+Invoked command in '/rosProjects/joystick/build/joystick' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /rosProjects/joystick/build/joystick
